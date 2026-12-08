@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |P.S.SABARI | **Reg. No.:** | 212225040352|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+
 
 ---
 
@@ -47,7 +47,9 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1047" height="790" alt="image" src="https://github.com/user-attachments/assets/6efe2601-abd7-47bd-9d24-ba838f3b500a" />
+<img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/fa1d9411-5813-442e-90f2-3ee32868dd44" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,19 +59,21 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/50cbfb87-6f21-4df8-a1b8-d5ae37d9a26f" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/8afd8eba-43a0-4f5b-bad9-f4e15ef7cfbc" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = _5_____ V      Frequency f = __50____ Hz      Null voltage = __0____ V**
 
 ### A. Positive displacement of core
 
